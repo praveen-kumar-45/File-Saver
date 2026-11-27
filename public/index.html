@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CXG Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <h1 class="logo">CXG Projects</h1>
+    <nav id="folderList"></nav>
+
+    <button id="addBtn" class="add-btn">+ Add Project</button>
+    <form id="addForm" class="add-form" hidden>
+      <input id="newName" type="text" placeholder="Project name" maxlength="60" autocomplete="off" />
+      <div class="add-actions">
+        <button type="submit" class="save">Add</button>
+        <button type="button" id="cancelAdd" class="cancel">Cancel</button>
+      </div>
+    </form>
+  </aside>
+
+  <main class="content">
+    <header class="topbar">
+      <h2 id="pageTitle">Select a folder</h2>
+      <div class="top-actions">
+        <button id="uploadBtn" class="upload-btn">⬆ Import Files</button>
+        <input type="text" id="searchBox" placeholder="Search files..." />
+      </div>
+      <input type="file" id="fileInput" multiple hidden />
+    </header>
+
+    <section class="stats" id="stats"></section>
+    <section class="files" id="fileGrid"></section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

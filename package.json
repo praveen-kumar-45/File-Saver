@@ -1,0 +1,9 @@
+{
+  "name": "cxg-dashboard",
+  "version": "1.0.0",
+  "description": "CXG Dashboard - browse project documents by folder",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
